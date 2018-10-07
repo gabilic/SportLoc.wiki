@@ -1,0 +1,1 @@
+Kako se pišu imena varijabli, klasa, id-evi elemenata i ostalo
