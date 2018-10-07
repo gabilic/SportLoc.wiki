@@ -1,0 +1,1 @@
+Na što treba obratiti pažnju kod izrade
