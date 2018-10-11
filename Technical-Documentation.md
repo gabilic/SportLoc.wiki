@@ -6,4 +6,4 @@ Serve as a guideline for all future visual development of the application. They 
 * Main screen with create and view buttons has been removed. Successful login leads to event list.
 
 ## ERA model
-<to be put up here....>
+In construction....
