@@ -1,5 +1,0 @@
-## [Git Branching Process](https://github.com/gabilic/SportLoc/wiki/Git-Branching-Process)
-## [Important Issues](https://github.com/gabilic/SportLoc/wiki/Important-Issues)
-## [Improvement](https://github.com/gabilic/SportLoc/wiki/Improvement)
-## [Naming Convention](https://github.com/gabilic/SportLoc/wiki/Naming-Convention)
-## [YouTrack](https://github.com/gabilic/SportLoc/wiki/YouTrack)
