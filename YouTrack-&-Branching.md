@@ -12,7 +12,7 @@ On the right side you can choose what do you want the issue to be. Scrum state s
 * Improvement - choose only if you want to improve a certain issue. Do not confuse with bugs.
 * QA (Test) - testing and checking already existing issue that you have finished. Also applies to unit testing and example of it would be "Testing login data is correctly sent"
 
-When all this is done, you need to add this issue to the board. Clicking on "Add to board" button you will get a dialog box in which you have to enter where it will show up. Text field Command will offer you boards and sprints to put that issue there. Example of that would be: add Board SportLoc Kanban Board First sprint 
+When all this is done, you need to add this issue to the board. Clicking on "Add to board" button you will get a dialog box in which you have to enter where it will show up. Text field Command will offer you boards and sprints to put that issue there. Epics do not require adding to boards. Example of that would be: add Board SportLoc Kanban Board First sprint 
 
-Apply the command and click Create. 
+Apply the command and click Create. The issue is now created and you can see check it out in two ways. First is to go to Agile Boards and clicking on "Unresolved issue not visible on board" or clicking on Issues and finding it in the Issue list. The issue is currently OPEN, but should be changed to SHORTLISTED. You can assign yourself or any other member to that issue and view it in Agile Boards under SHORTLISTED column.
 
