@@ -1,1 +1,11 @@
-Ideje za poboljšanje aplikacije i nabijanje kompliciranosti u svrhu odgovaranja količinskim zahtjevima projekta
+Here are placed ideas for improvement of the application. Some of them will be implemented and others are just on the drawing board to be discussed.
+
+* **Remove comments** - ability to remove your comments on someone's profile. If you want to rephrase the comment in a different way or your opinion of the person has changed, you should be able to delete your comment and add in another.
+* **Check for empty event** - filter that allows you to filter events that not full or to filter only public events that you don't need to send for approval.
+* **Show your comment first** - your comment on a person will be on top if you commented. In that way you can easily see what you've written or delete it if necessary.
+* **Google and Facebook login** - disputed as this may or may not be available in the application. Zlatko has volunteered to try doing it but nothing is certain yet.
+* **Remove starting screen** - removal of starting screen with view and create options. Due to the nature of the application this screen with background is not necessary.
+* **Autocomplete on sport search** - feature that enables autocompletion of sport words in order to make it easier to filter through sports.
+* **Comment system for event** - implemenation of comment system on each event for announcements, communication and other. Possible problems: trolling members that only join for leaving comments.
+* **Friend list** - users will be able to add or remove other users to their friend list for easier contact.
+* **Gamification** - for comments on other people users will receive levels which mark their participation in evaluating other members. Levels would be predefined and update with number of comments left.
