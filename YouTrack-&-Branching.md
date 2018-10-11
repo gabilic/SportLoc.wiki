@@ -1,3 +1,4 @@
-## Intro to YouTrack
+This is a guide on how to use YouTrack and work with Git branches during development. Code and steps will be explained and serve as a reminder of what is good practice on the project.
 
-_Write a tutorial about using YouTrack, specifically creating new issues, editing them and adding them to the board. Also explain the branching system that's going to be used in the project._
+
+
