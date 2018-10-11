@@ -7,6 +7,12 @@ After that you have to name your issue and write a description. The summary shou
 On the right side you can choose what do you want the issue to be. Scrum state should be OPEN, while other things could be anything. Priority usually isn't that important but you should put the issue into the correct sprint and choose a type. 
 * Task - basic block of the process. Examples are "Creating UI for Login screen" or "Building backend for Registration"
 * Bug - small creature. Also, an error in the code which doesn't cause serious issues but should be corrected such as screen not scrolling or weird characters on entry
-* Epic - collection of tasks, essentially a group. Example of that would be epics for phases in the project.
-*
+* Epic - collection of tasks, essentially a group. Example of that would be epics for phases in the project
+* Documentation - process of writing or documenting other tasks or parts of the project. Example would be "Writing description of web service"
+* Improvement - choose only if you want to improve a certain issue. Do not confuse with bugs.
+* QA (Test) - testing and checking already existing issue that you have finished. Also applies to unit testing and example of it would be "Testing login data is correctly sent"
+
+When all this is done, you need to add this issue to the board. Clicking on "Add to board" button you will get a dialog box in which you have to enter where it will show up. Text field Command will offer you boards and sprints to put that issue there. Example of that would be: add Board SportLoc Kanban Board First sprint 
+
+Apply the command and click Create. 
 
