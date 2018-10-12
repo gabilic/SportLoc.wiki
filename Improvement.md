@@ -8,4 +8,5 @@ Here are placed ideas for improvement of the application. Some of them will be i
 * **Autocomplete on sport search** - feature that enables autocompletion of sport words in order to make it easier to filter through sports.
 * **Comment system for event** - implemenation of comment system on each event for announcements, communication and other. Possible problems: trolling members that only join for leaving comments.
 * **Friend list** - users will be able to add or remove other users to their friend list for easier contact.
-* **Gamification** - for comments on other people, users will receive levels which mark their participation in evaluating other members. Levels would be predefined and update with the number of comments left.
+* **Gamification** - for comments on other people, users will receive levels which mark their participation in evaluating other members. Levels would be predefined and updated with the number of comments left.
+* **About** - screen with info about the developers, current version, contact mail for adding new sports or cities and other similar things present in drawer. 
