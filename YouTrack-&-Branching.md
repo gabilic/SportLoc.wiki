@@ -16,7 +16,7 @@ When all this is done, you need to add this issue to the board. Clicking on "Add
 
 Apply the command and click Create. The issue is now created and you can see check it out in two ways. First is to go to Agile Boards and clicking on "Unresolved issue not visible on board" or clicking on Issues and finding it in the Issue list. The issue is currently OPEN, but should be changed to SHORTLISTED. You can assign yourself or any other member to that issue and view it in Agile Boards under SHORTLISTED column.
 
-**Working**
+## Working
 Before doing anything you should put the assigned issue in IN PROGRESS column. This indicates that you have started your work and have begun learning or coding the project. Open your git bash console in your project folder and type:
 
 ticks
