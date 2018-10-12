@@ -19,7 +19,7 @@ Apply the command and click Create. The issue is now created and you can see che
 ## Working
 Before doing anything you should put the assigned issue in IN PROGRESS column. This indicates that you have started your work and have begun learning or coding the project. Open your git bash console in your project folder and type:
 
-ticks
+`ticks`
 
 
 
