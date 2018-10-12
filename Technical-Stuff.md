@@ -8,6 +8,7 @@ Serve as a guideline for all future visual development of the application. They 
 
 **Changes:**
 * Main screen with create and view buttons has been removed. Successful login leads to event list.
+* Drawer will not be on the top but on the left side. It will contain options shown in mock ups and some additional ones.
 
 ## ERA model
 In construction....
