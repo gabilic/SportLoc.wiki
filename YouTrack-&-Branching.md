@@ -19,9 +19,28 @@ Apply the command and click Create. The issue is now created and you can see che
 ## Working
 Before doing anything you should put the assigned issue in IN PROGRESS column. This indicates that you have started your work and have begun learning or coding the project. Open your git bash console in your project folder and type:
 
-`ticks`
+`git checkout develop`
 
+This positions you on _develop _branch. From there you can branch out your task branch. In this example it will be _SL-5_, but after SL there can be any number which uniquely identifies your task. Pulling of develop branch on your local repository should be done before creation of a new branch:
 
+`git pull`
 
+Git will now automatically pull changes that have been merged onto develop branch and now you can create your new branch:
 
+`git checkout -b SL-5`
 
+Great. Now you are positioned on your branch and you can create things, change existing things, implement elements and other work related things. After you are done with your work and think it is alright put your changes on Git using these commands:
+
+`git add .
+git commit`
+
+Command adds all changed and newly created files to the stating area, which is just list of things ready to be pushed up there. Do the commit command only when you are sure you want to put it there. Vim should be opened and then you press SHIFT+A. This allows you to prepare a message. Enter message subject and then press ENTER to type in commit message itself. Be mindful that subject only allows 50 characters, so keep it clear and concise. When you're finished press ESCAPE and then hold SHIFT and press SHIFT+Z twice. Your message and commit should be ready, and you can execute this with:
+
+`git push`
+
+Files you have selected should by running this command be pushed into your branch. It may ask for your password but that is a may. Now you can put your card into READY FOR REVIEW. If all goes well and the code is accepted you can put the card into RESOLVED and merge your branch with master:
+
+`git checkout develop
+git merge SL-5`
+
+And now it's merged with develop branch assuming there aren't any conflicts. If your code doesn't pass review or you need to do certain changes fix your issues and repeat everything from adding git files to staging area. It is important not to merge with develop before code review passes! You can commit and push any changes in your code fix as many time as you like but don't merge it unless it's approved. This concludes YouTrack tool and Git branching process. 
