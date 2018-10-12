@@ -1,6 +1,6 @@
 This is a guide on how to use YouTrack and work with Git branches during development. Code and steps will be explained and serve as a reminder of what is good practice on the project.
 
-##YouTrack
+## YouTrack
 
 So you made up your mind and want to start work on your assigned task. For the purposes of this tutorial let's say that your task is "Create event list UI". First thing you want to do is go to Issues and click Create Issue button which opens new issue form.
 
