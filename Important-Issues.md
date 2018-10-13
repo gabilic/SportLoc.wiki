@@ -3,4 +3,4 @@ List of things we should take into account during project development. Important
 * **Technical documentation** should be completely in line with the project
 * Once the features (login, registration, ability to join event, event search and filtering etc.) have been set they should not be removed or added in project development
 * **Android Studio** should be set to version 3.2.1 and not updated during the development, that includes gradle (to be) and SDK (to be). Updating anything can mess up gradle settings and overall reduce work effectiveness.
-* **Data binding** should be done using Bean
+* **Data binding** should be used throughout the project
