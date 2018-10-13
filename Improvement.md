@@ -10,3 +10,4 @@ Here are placed ideas for improvement of the application. Some of them will be i
 * **Friend list** - users will be able to add or remove other users to their friend list for easier contact.
 * **Gamification** - for comments on other people, users will receive levels which mark their participation in evaluating other members. Levels would be predefined and updated with the number of comments left.
 * **About** - screen with info about the developers, current version, contact mail for adding new sports or cities and other similar things present in drawer. 
+* **Search** - quick terms in the top of the screen by tapping the magnifier icon
