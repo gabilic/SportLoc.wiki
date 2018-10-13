@@ -40,6 +40,6 @@ Command adds all changed and newly created files to the stating area, which is j
 
 `git push`
 
-Files you have selected should by running this command be pushed into your branch. It may ask for your password but that is a may. Now you can put your card into READY FOR REVIEW. If all goes well and the code is accepted you can put the card into RESOLVED and go to GitHub Pull Requests. There create a new pull request and name <>. Reviewer will merge your branch with develop branch if everything is alright.
+Files you have selected should by running this command be pushed into your branch. It may ask for your password but that is a may. Now you can put your card into READY FOR REVIEW. If all goes well and the code is accepted you can put the card into RESOLVED and go to GitHub Pull Requests. There create a new pull request, name it as your issue (example SL-5), write description as git message and add reviewer. He will merge your branch with develop branch if everything is alright.
 
 And now it's merged with develop branch assuming there aren't any conflicts. If your code doesn't pass review or you need to do certain changes fix your issues and repeat everything from adding git files to staging area. It is important not to merge with develop before code review passes! You can commit and push any changes in your code fix as many time as you like but don't merge it unless it's approved. This concludes YouTrack tool and Git branching process. 
