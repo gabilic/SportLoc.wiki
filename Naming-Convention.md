@@ -14,7 +14,7 @@ Here are rules on how and in what form to write names of variables, methods, ele
 * Image view - **img** : _imgLogo_
 * Check box - **cbx** : _cbxEndTime_
 * Floating Action Button - **fab**
-* Switch - _sw_
+* Switch - **sw**
 
 ## Other
 * ID of strings should be in alphabetic order. This is especially important in strings.xml file for easier management. Put prefixes of things you want to designate if they can be applied.
