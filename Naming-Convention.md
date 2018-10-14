@@ -10,7 +10,7 @@ Here are rules on how and in what form to write names of variables, methods, ele
 * Recycler view - **rcv** : _rcvEventList_
 * Scroll view - **scv** : _scvButtonScroll_
 * Text view - **tv** : _txtTitle_
-* Edit text - *etv* : _etvPassword_
+* Edit text - **etv** : _etvPassword_
 * Button - **btn** : _btnJoinLeaveRequest_
 * Image view - **iv** : _imgLogo_
 * Check box - **cbx** : _cbxEndTime_
