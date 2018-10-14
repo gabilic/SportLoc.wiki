@@ -4,11 +4,11 @@ Here are rules on how and in what form to write names of variables, methods, ele
 * **Classes and Interfaces** - should be nouns and have starting letter of each word capitalized. Use whole words and example of this practice are _EventDetailsActivity_ and _WebServiceCaller_
 * **Methods** - should be verbs that start with lowercase letter and have every next word letter capitalized. Examples would be _setupViewPager_ and _resetPassword_
 * **Variables** - should be written lowercase and have every next word letter capitalized if you need to expand it. In that way there are phonetically identical to methods with examples _location _and _creatorUsername_
-* **Constants** - should be entirely uppercase and separated by _ with examples like _CONSTANT_VARIABLE_ and _MAXIMUM_HEIGHT_
+* **Constants** - should be entirely uppercase and separated by underscore with examples like _CONSTANT_VARIABLE_ and _MAXIMUM_HEIGHT_
 
 ## XML
 * Something
 
 ## Other
 * ID of strings should be in alphabetic order. This is especially important in strings.xml file for easier management. Put prefixes of things you want to designate if they can be applied.
-* Image names should be lowercase and separated with _ like _ic_launcher.png_ and _app_logo.png_
+* Image names should be lowercase and separated with underscore like _ic_launcher.png_ and _app_logo.png_
