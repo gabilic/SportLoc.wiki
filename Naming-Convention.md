@@ -7,8 +7,11 @@ Here are rules on how and in what form to write names of variables, methods, ele
 * **Constants** - should be entirely uppercase and separated by underscore with examples like _CONSTANT_VARIABLE_ and _MAXIMUM_HEIGHT_
 
 ## XML
-* Recycler view - Prefix **rcv**; example _rcvEventList_
-* Scroll view - Prefix **scv**
+* Recycler view - **rcv** : _rcvEventList_
+* Scroll view - **scv** : _scvButtonScroll_
+* Text view - **txt** : _txtTitle_
+* Button - **btn** : _btnJoinLeaveRequest_
+* Image view - **img** : _imgLogo_
 
 ## Other
 * ID of strings should be in alphabetic order. This is especially important in strings.xml file for easier management. Put prefixes of things you want to designate if they can be applied.
