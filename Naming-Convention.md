@@ -9,12 +9,12 @@ Here are rules on how and in what form to write names of variables, methods, ele
 ## XML
 * Recycler view - **rcv** : _rcvEventList_
 * Scroll view - **scv** : _scvButtonScroll_
-* Text view - **txt** : _txtTitle_
+* Text view - **tv** : _txtTitle_
+* Edit text - *etv* : _etvPassword_
 * Button - **btn** : _btnJoinLeaveRequest_
-* Image view - **img** : _imgLogo_
+* Image view - **iv** : _imgLogo_
 * Check box - **cbx** : _cbxEndTime_
 * Floating Action Button - **fab**
-* Switch - **sw**
 
 ## Other
 * ID of strings should be in alphabetic order. This is especially important in strings.xml file for easier management. Put prefixes of things you want to designate if they can be applied.
