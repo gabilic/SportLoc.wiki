@@ -34,6 +34,7 @@ Git will now automatically pull changes that have been merged onto develop branc
 Great. Now you are positioned on your branch and you can create things, change existing things, implement elements and other work related things. After you are done with your work and think it is alright put your changes on Git using these commands:
 
 `git add .
+
 git commit`
 
 Command adds all changed and newly created files to the stating area, which is just list of things ready to be pushed up there. Do the commit command only when you are sure you want to put it there. Vim should be opened and then you press SHIFT+A. This allows you to prepare a message. Enter message subject and then press ENTER to type in commit message itself. Be mindful that subject only allows 50 characters, so keep it clear and concise. When you're finished press ESCAPE and then hold SHIFT and press SHIFT+Z twice. Your message and commit should be ready, and you can execute this with:
