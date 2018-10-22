@@ -8,4 +8,4 @@ List of things we should take into account during project development. Important
 * **Message** for commit should be in past tense as in something that was implemented 
 * **Story point** designates about two hours of working time
 * **City** in database is actually a place, it can be city, town, village, or anything like that
-* **Pending** in database if 1 if user is waiting to be approved or 0 if accepted
+* **Sports** should have one row _Other_ for other activities that users can describe in event summary 
