@@ -7,3 +7,4 @@ List of things we should take into account during project development. Important
 * **Issue** subject and description should be in future tense like something what should be implemented
 * **Message** for commit should be in past tense as in something that was implemented 
 * **Story point** designates about two hours of working time
+* **City** in database is actually a place, it can be city, town, village, or anything like that
