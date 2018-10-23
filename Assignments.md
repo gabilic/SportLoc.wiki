@@ -8,14 +8,14 @@ This page designates assignments and elements that will be done during the proje
 
 | Element | UI (XML) | Logic | Server | 
 | ------------- | ------------- | ------------- | ------------- |
-| Login | | | |
-| Registration | | | |
-| Event CRUD | | | |
-| Filter & Search | | | |
-| Drawer | | | |
-| Event application | | | |
-| Profile | Content Cell | | |
-| Comments | Content Cell | | |
+| Login | Ilić | | Veki |
+| Registration | | | Veki |
+| Event CRUD | | | Veki |
+| Filter & Search | | | Veki |
+| Drawer | | | - |
+| Event application | | | Veki |
+| Profile | Content Cell | | Veki |
+| Comments | Content Cell | | Veki |
 
 **Other** - About (Veki)
 
