@@ -11,8 +11,8 @@ This page designates assignments and elements that will be done during the proje
 | Filter & Search | | | Veki |
 | Drawer | | | - |
 | Event application | | | Veki |
-| Profile | Content Cell | | Veki |
-| Comments | Content Cell | | Veki |
+| Profile | | | Veki |
+| Comments | | | Veki |
 
 **Other** - About (Veki)
 
