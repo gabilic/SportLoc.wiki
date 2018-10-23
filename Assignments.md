@@ -16,8 +16,6 @@ This page designates assignments and elements that will be done during the proje
 | Event application | | | |
 | Profile | Content Cell | | |
 | Comments | Content Cell | | |
-| Friend list* | | | |
-| Levels* | | | |
 
 **Other** - About (Veki)
 
