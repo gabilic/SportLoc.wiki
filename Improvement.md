@@ -1,5 +1,12 @@
 Here are placed ideas for improvement of the application. Some of them will be implemented and others are just on the drawing board to be discussed.
 
+### Legend (priority)
+* **H** (high) - this will be and has to be done
+* **M** (medium) - this could be done once everything high is done
+* **L** (low) - this probably won't be done or included
+
+## Functionalities
+
 * **Remove comments** (H) - ability to remove your comments on someone's profile. If you want to rephrase the comment in a different way or your opinion of the person has changed, you should be able to delete your comment and add in another one.
 * **Check for empty event** (H) - filter that allows you to filter out events that not full or to filter out only public events that you don't need to send for approval.
 * **Show your comment first** (H) - your comment on a person will be on top if you commented. In that way you can easily see what you've written or delete it if necessary.
