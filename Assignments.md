@@ -2,17 +2,17 @@ This page designates assignments and elements that will be done during the proje
 
 ### Application elements (sprint numbers)
 
-| Element | UI (XML) | Logic | Server | 
-| ------------- | ------------- | ------------- | ------------- |
-| Login | Ilić | | Veki (1) |
-| Registration | | | Veki (1) |
-| Event CRUD | | | Veki (2) |
-| Event list | | | Veki (2) | 
-| Filter & Search | | | Veki (3) |
-| Drawer | | | - |
-| Event application | | | Veki (3) |
-| Profile | | | Veki (4) |
-| Comments | | | Veki (4) |
+| Element | UI + Logic | Server | 
+| ------------- | ------------- | ------------- |
+| Login | Ilić | Veki (1) |
+| Registration | Fićo | Veki (1) |
+| Event CRUD | Meho | Veki (2) |
+| Event list | Ilić | Veki (2) | 
+| Filter & Search | Meho / Ilić | Veki (3) |
+| Drawer | Ilić | - |
+| Event application | Veki | Veki (3) |
+| Profile | Ivan | Veki (4) |
+| Comments | Ivan / Fićo | Veki (4) |
 
 **Other** - About (Veki)
 
