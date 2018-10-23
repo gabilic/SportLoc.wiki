@@ -8,3 +8,5 @@ This page designates assignments and elements that will be done during the proje
 **L** (low) - this probably won't be done or included
 
 ### Application elements
+
+* 
