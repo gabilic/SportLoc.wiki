@@ -10,7 +10,7 @@ Here are placed ideas for improvement of the application. Some of them will be i
 * **Gamification** - for comments on other people, users will receive levels which mark their participation in evaluating other members. Levels would be predefined and updated with the number of comments left.
 * **Friend list** - users will be able to add or remove other users to their friend list for easier contact.
 * **Google and Facebook login** - disputed as this may or may not be available in the application. Zlatko has volunteered to try doing it but nothing is certain yet.
-* **Comment system for event** (L) - implemenation of comment system on each event for announcements, communication and other. Possible problems: trolling members that only join for leaving comments.
+* **Comment system for event** - implemenation of comment system on each event for announcements, communication and other. Possible problems: trolling members that only join for leaving comments.
 
 ## General improvements
 
