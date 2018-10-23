@@ -19,5 +19,5 @@ Here are placed ideas for improvement of the application. Some of them will be i
 * **Friend list** - users will be able to add or remove other users to their friend list for easier contact.
 * **Gamification** - for comments on other people, users will receive levels which mark their participation in evaluating other members. Levels would be predefined and updated with the number of comments left.
 * **Comment system for event** - implemenation of comment system on each event for announcements, communication and other. Possible problems: trolling members that only join for leaving comments.
-* **Categories** (Comments) - comments on users belong in certain categories that can describe person as a form of gamification.
+* **Categories** - comments on users belong in certain categories that can describe person as a form of gamification.
 
