@@ -1,21 +1,24 @@
 Here are placed ideas for improvement of the application. Some of them will be implemented and others are just on the drawing board to be discussed.
 
-### Legend (priority)
+## Legend (priority)
 * **H** (high) - this will be and has to be done
 * **M** (medium) - this could be done once everything high is done
 * **L** (low) - this probably won't be done or included
 
 ## Functionalities
 
-* **Remove comments** (H) - ability to remove your comments on someone's profile. If you want to rephrase the comment in a different way or your opinion of the person has changed, you should be able to delete your comment and add in another one.
-* **Check for empty event** (H) - filter that allows you to filter out events that not full or to filter out only public events that you don't need to send for approval.
-* **Show your comment first** (H) - your comment on a person will be on top if you commented. In that way you can easily see what you've written or delete it if necessary.
-* **Google and Facebook login** (M) - disputed as this may or may not be available in the application. Zlatko has volunteered to try doing it but nothing is certain yet.
-* **Remove starting screen** - removal of starting screen with view and create options. Due to the nature of the application this screen with background is not necessary.
-* **Autocomplete on sport search** (M) - feature that enables autocompletion of sport words in order to make it easier to filter through sports.
+* **Gamification** - for comments on other people, users will receive levels which mark their participation in evaluating other members. Levels would be predefined and updated with the number of comments left.
+* **Friend list** - users will be able to add or remove other users to their friend list for easier contact.
+* **Google and Facebook login** - disputed as this may or may not be available in the application. Zlatko has volunteered to try doing it but nothing is certain yet.
 * **Comment system for event** (L) - implemenation of comment system on each event for announcements, communication and other. Possible problems: trolling members that only join for leaving comments.
-* **Friend list** (L) - users will be able to add or remove other users to their friend list for easier contact.
-* **Categories** (?) - comments on users belong in certain categories that can describe the person playing.
-* **Gamification** (L) - for comments on other people, users will receive levels which mark their participation in evaluating other members. Levels would be predefined and updated with the number of comments left.
-* **About** (H) - screen with info about the developers, current version, contact mail for adding new sports or cities and other similar things present in drawer. One level adds one karma point to the user.
-* **Search** (M) - quick terms in the top of the screen by tapping the magnifier icon
+
+## General improvements
+
+* **Remove comments** - ability to remove your comments on someone's profile. If you want to rephrase the comment in a different way or your opinion of the person has changed, you should be able to delete your comment and add in another one.
+* **Check for empty event** - filter that allows you to filter out events that not full or to filter out only public events that you don't need to send for approval.
+* **Show your comment first** - your comment on a person will be on top if you commented. In that way you can easily see what you've written or delete it if necessary.
+* **Remove starting screen** - removal of starting screen with view and create options. Due to the nature of the application this screen with background is not necessary.
+* **Autocomplete on sport search** - feature that enables autocompletion of sport words in order to make it easier to filter through sports.
+* **Categories** - comments on users belong in certain categories that can describe the person playing.
+* **About** - screen with info about the developers, current version, contact mail for adding new sports or cities and other similar things present in drawer. One level adds one karma point to the user.
+* **Search** - quick terms in the top of the screen by tapping the magnifier icon
