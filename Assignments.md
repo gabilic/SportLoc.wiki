@@ -4,15 +4,16 @@ This page designates assignments and elements that will be done during the proje
 
 | Element | UI + Logic | Server | 
 | ------------- | ------------- | ------------- |
-| Login | Ilić (1) | Veki () |
-| Registration | Fićo (1) | Veki () |
-| Event CRUD | Meho (1) | Veki () |
-| Event list | Ilić (2) | Veki () | 
-| Filter & Search | Meho (3) / Ilić (3) | Veki () |
+| Normal login | Ilić (1) | Veki (1) |
+| G/F login | Meho (2) | Meho (2) |
+| Registration | Fićo (1) | Veki (1) |
+| Event CRUD | Meho (1) | Veki (2) / Fićo (2) |
+| Event list | Ilić (2) | Ivan (2) / Meho (2) |
+| Filter & Search | Meho (3) / Ilić (3) | Veki (3) |
 | Drawer | Ilić (3) | - |
-| Event application | Veki (3) | Veki () |
-| Profile | Ivan (1) | Veki () |
-| Comments | Ivan (3) / Fićo (3) | Veki () |
+| Event application | Veki (3) | Veki (3) |
+| Profile | Ivan (1) | Veki (3) |
+| Comments | Ivan (3) / Fićo (3) | Veki (3) |
 
 **Other** - About (Veki)
 
