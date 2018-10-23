@@ -5,6 +5,24 @@ Here are placed ideas for improvement of the application. Some of them will be i
 * **M** (medium) - this could be done once everything is done
 * **L** (low) - this probably won't be done or included
 
+## Element table
+
+| Element | High | Medium | Low | 
+| ------------- | ------------- | ------------- | ------------- |
+| Regular login | ⨂ | | |
+| Registration | ⨂ | | |
+| Event CRUD | ⨂ | | |
+| Event list | ⨂ | | | 
+| Filter & Search | ⨂ | | |
+| Drawer | ⨂ | | |
+| Event application | ⨂ | | |
+| Profile | ⨂ | | |
+| Profile comments | ⨂ | | |
+| Facebook Google login | | ⨂ | |
+| Friend list | | ⨂ | |
+| Event comments | | | ⨂ |
+| Gamification | | | ⨂ |
+
 ## New Functionalities
 
 * **Friend list** - users will be able to add or remove other users to their friend list for easier contact.
