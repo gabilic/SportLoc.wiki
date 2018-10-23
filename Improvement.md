@@ -2,7 +2,7 @@ Here are placed ideas for improvement of the application. Some of them will be i
 
 ## Legend (priority)
 * **H** (high) - this will be and has to be done
-* **M** (medium) - this could be done once everything high is done
+* **M** (medium) - this could be done once everything is done
 * **L** (low) - this probably won't be done or included
 
 ## New Functionalities
