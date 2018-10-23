@@ -12,7 +12,7 @@ Here are placed ideas for improvement of the application. Some of them will be i
 
 ## Pending improvements
 
-* **Search** - quick terms in the top of the screen by tapping the magnifier icon
+* **Search** - quick terms in the top of the screen by tapping on the magnifier icon
 
 ## Other suggestions
 
