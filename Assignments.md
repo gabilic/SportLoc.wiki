@@ -1,15 +1,23 @@
 This page designates assignments and elements that will be done during the project.
 ### Legend (priority)
+* **H** (high) - this will be and has to be done
+* **M** (medium) - this could be done once everything high is done
+* **L** (low) - this probably won't be done or included
 
-**H** (high) - this will be and has to be done
+### Application elements (sprint numbers)
 
-**M** (medium) - this could be done once everything high is done
+| Element | UI (XML) | Logic | Server | 
+| ------------- | ------------- | ------------- | ------------- |
+| Login | | | |
+| Registration | | | |
+| Event CRUD | | | |
+| Filter & Search | | | |
+| Drawer | | | |
+| Event application | | | |
+| Profile | Content Cell | | |
+| Comments | Content Cell | | |
+| Friend list* | | | |
+| Levels* | | | |
 
-**L** (low) - this probably won't be done or included
+**Other** - About (Veki)
 
-### Application elements
-
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
