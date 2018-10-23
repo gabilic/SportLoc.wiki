@@ -13,7 +13,7 @@ Here are placed ideas for improvement of the application. Some of them will be i
 
 ## Existing Functionalities
 
-* **Google and Facebook login** (Login) - disputed as this may or may not be available in the application. Zlatko has volunteered to try doing it but nothing is certain yet.
+* **Google and Facebook login** (Login) - disputed as this may or may not be available in the application. Includes login using Google and Facebook accounts.
 * **Categories** (Comments) - comments on users belong in certain categories that can describe person as a form of gamification.
 
 ## General improvements
