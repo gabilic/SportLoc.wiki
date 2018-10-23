@@ -7,6 +7,7 @@ This page designates assignments and elements that will be done during the proje
 | Login | Ilić | | Veki |
 | Registration | | | Veki |
 | Event CRUD | | | Veki |
+| Event list | | | Veki | 
 | Filter & Search | | | Veki |
 | Drawer | | | - |
 | Event application | | | Veki |
