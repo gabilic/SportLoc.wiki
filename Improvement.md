@@ -38,7 +38,7 @@ Here are placed ideas for improvement of the application. Some of them will be i
 
 * **Remove comments** - ability to remove your comments on someone's profile. If you want to rephrase the comment in a different way or your opinion of the person has changed, you should be able to delete your comment and add in another one.
 * **Check for empty event** - filter that allows you to filter out events that not full or to filter out only public events that you don't need to send for approval.
-* **Check for my events ** - filter that allows you to filter out events that are made by current viewing user
+* **Check for my events** - filter that allows you to filter out events that are made by current viewing user
 * **Show your comment first** - your comment on a person will be on top if you commented. In that way you can easily see what you've written or delete it if necessary.
 * **Remove starting screen** (APPROVED) - removal of starting screen with view and create options. Due to the nature of the application this screen with background is not necessary.
 * **Autocomplete on sport search** - feature that enables autocompletion of sport words in order to make it easier to filter through sports.
