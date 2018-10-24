@@ -14,4 +14,4 @@ Serve as a guideline for all future visual development of the application. They 
 * Drawer will not be on the top but on the left side. It will contain options shown in mock ups and some additional ones.
 
 ## ERA model
-In construction....
+![](https://i.imgur.com/5wiCfGr.png)
