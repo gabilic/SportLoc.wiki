@@ -13,6 +13,7 @@ Here are placed ideas for improvement of the application. Some of them will be i
 ## Pending improvements
 
 * **Search** - quick terms in the top of the screen by tapping on the magnifier icon
+* **Picture** - user will be able to add profile image to the screen
 
 ## Other suggestions
 
