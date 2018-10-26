@@ -1,1 +1,1 @@
-This will serve as template for all visual design including buttons, color hex codes and other similar issues.
+This will serve as template for all visual design including buttons, color hex codes and other similar stuff.
