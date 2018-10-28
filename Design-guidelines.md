@@ -14,4 +14,5 @@ This will serve as template for all visual design including buttons, color hex c
 
 ## Design
 ![](https://i.imgur.com/AXQFraQ.png)
-EDIT: Drop down menu button is the same as normal button with downward facing triangle on right side
+
+**EDIT:** Drop down menu button is the same as normal button with downward facing triangle on right side
