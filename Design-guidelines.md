@@ -11,3 +11,6 @@ This will serve as template for all visual design including buttons, color hex c
 * **Google** (#AA2417) - used for Google button
 * **Green** (#006f00) - used for positive karma and upvote 
 * **Red** (#790000) - used for negative karma and downvote
+
+## Design
+![](https://i.imgur.com/AXQFraQ.png)
