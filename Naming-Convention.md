@@ -16,6 +16,16 @@ Here are rules on how and in what form to write names of variables, methods, ele
 * Check box - **cbx** : _cbxEndTime_
 * Floating Action Button - **fab**
 
+## Layout
+* Activity - **activity** : _activity_user_profile_
+* Fragment - **fragment** : _fragment_participants_
+* Dialog - **dialog** : _dialog_change_settings_
+* Item -  **item** : _item_approved_user_
+
 ## Other
+* Resource files should be in plural, for example strings.xml, styles.xml, colors.xml or attributes.xml
 * ID of strings should be in alphabetic order. This is especially important in strings.xml file for easier management. Put prefixes of things you want to designate if they can be applied.
 * Image names should be lowercase and separated with underscore that look like _ic_launcher.png_ and _app_logo.png_
+* Separate states with underscore and state name. This could be _btn_normal_pressed_ or _btn_normal_disabled_
+
+For more information visit this [this link](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md).
