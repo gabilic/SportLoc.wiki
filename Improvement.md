@@ -14,6 +14,7 @@ Here are placed ideas for improvement of the application. Some of them will be i
 
 * **Search** - quick terms in the top of the screen by tapping on the magnifier icon
 * **Picture** - user will be able to add profile image to the screen
+* **Confirmation** - upon registration user will be asked to verify this action with code sent to e-mail address
 
 ## Other suggestions
 
