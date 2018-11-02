@@ -2,7 +2,7 @@
 ### MVVM
 
 ## ERA model
-![](https://i.imgur.com/SEOXAjc.png)
+![](https://i.imgur.com/cetR1Xv.png)
 **Note:** Column email in table User is unique.
 
 ## Wireframe
