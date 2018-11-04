@@ -13,6 +13,7 @@
 * Address and description in event create and edit don't have label. Address has _Unesite adresu_ placeholder text and description is a multiline element with placeholder _Opis događaja_
 * Name, surname, e-mail and password don't have labels in editing user profile
 * User description in editing user profile doesn't have label but has placeholder _O meni_
+* Buttons for gender on registration are now a drop down menu or spinner
 
 ## Mock-ups
 Serve as a guideline for all future visual development of the application. They can be changed in progress for various reasons but will be updated below. Font on the mock-ups is Arial.
