@@ -24,7 +24,7 @@ Here are rules on how and in what form to write names of variables, methods, ele
 
 ## Other
 * Resource files should be in plural, for example _strings.xml_, _styles.xml_, _colors.xml_ or _attributes.xml_
-* IDs of strings in _strings.xml_ resource file should be in **alphabetic order**. Put prefixes of things you want to designate if they can be applied in the following order: _layout_view_name_ (_main_btn_account_, _login_tv_password_).
+* IDs of strings in _strings.xml_ resource file should be in **alphabetic order**. Put prefixes of things you want to designate if they can be applied in the following order: _layout_view_name_ (Examples: _main_btn_account_, _login_tv_password_).
 * Image names should be lowercase and separated with underscore that look like _ic_launcher.png_ and _app_logo.png_
 * Separate states with underscore and state name. This could be _btn_normal_pressed_ or _btn_normal_disabled_
 
