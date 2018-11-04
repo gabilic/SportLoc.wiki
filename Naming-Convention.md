@@ -7,13 +7,13 @@ Here are rules on how and in what form to write names of variables, methods, ele
 * **Constants** - should be entirely uppercase and separated by underscore with examples like _CONSTANT_VARIABLE_ and _MAXIMUM_HEIGHT_
 
 ## XML
-* Recycler view - **rcv** : _rcvEventList_
-* Scroll view - **scv** : _scvButtonScroll_
+* Recycler view - **rcv** : _rvEventList_
+* Scroll view - **scv** : _svButtonScroll_
 * Text view - **tv** : _tvTitle_
-* Edit text - **etv** : _etvPassword_
+* Edit text - **etv** : _etPassword_
 * Button - **btn** : _btnJoinLeaveRequest_
 * Image view - **iv** : _ivLogo_
-* Check box - **cbx** : _cbxEndTime_
+* Check box - **cbx** : _cbEndTime_
 * Floating Action Button - **fab**
 
 ## Layout
@@ -23,8 +23,8 @@ Here are rules on how and in what form to write names of variables, methods, ele
 * Item -  **item** : _item_approved_user_
 
 ## Other
-* Resource files should be in plural, for example strings.xml, styles.xml, colors.xml or attributes.xml
-* ID of strings should be in alphabetic order. This is especially important in strings.xml file for easier management. Put prefixes of things you want to designate if they can be applied.
+* Resource files should be in plural, for example _strings.xml_, _styles.xml_, _colors.xml_ or _attributes.xml_
+* IDs of strings in _strings.xml_ resource file should be in **alphabetic order**. Put prefixes of things you want to designate if they can be applied in the following order: _layout_view_name_ (_main_btn_account_, _login_tv_password_).
 * Image names should be lowercase and separated with underscore that look like _ic_launcher.png_ and _app_logo.png_
 * Separate states with underscore and state name. This could be _btn_normal_pressed_ or _btn_normal_disabled_
 
