@@ -7,13 +7,13 @@ Here are rules on how and in what form to write names of variables, methods, ele
 * **Constants** - should be entirely uppercase and separated by underscore with examples like _CONSTANT_VARIABLE_ and _MAXIMUM_HEIGHT_
 
 ## XML
-* Recycler view - **rv** : _rvEventList_
-* Scroll view - **sv** : _svButtonScroll_
-* Text view - **tv** : _tvTitle_
-* Edit text - **et** : _etPassword_
-* Button - **btn** : _btnJoinLeaveRequest_
-* Image view - **iv** : _ivLogo_
-* Check box - **cb** : _cbEndTime_
+* Recycler view - **rv** : _rv_event_list_
+* Scroll view - **sv** : _sv_button_scroll_
+* Text view - **tv** : _tv_title_
+* Edit text - **et** : _et_password_
+* Button - **btn** : _btn_join_leave_request_
+* Image view - **iv** : _iv_logo_
+* Check box - **cb** : _cb_end_time_
 * Floating Action Button - **fab**
 
 ## Layout
