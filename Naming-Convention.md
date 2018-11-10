@@ -14,6 +14,7 @@ Here are rules on how and in what form to write names of variables, methods, ele
 * Button - **btn** : _btn_join_leave_request_
 * Image view - **iv** : _iv_logo_
 * Check box - **cb** : _cb_end_time_
+* Spinner - **spn** : _spn_gender_
 * Floating Action Button - **fab**
 
 ## Layout
