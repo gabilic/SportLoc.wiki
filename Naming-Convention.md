@@ -16,7 +16,9 @@ Here are rules on how and in what form to write names of variables, methods, ele
 * Check box - **cb** : _cb_end_time_
 * Spinner - **spn** : _spn_gender_
 * Switch - **sw** : _sw_show_password_
+* Image Button - **imb** - _imb_vote_
 * Floating Action Button - **fab**
+
 
 ## Layout
 * Activity - **activity** : _activity_user_profile_
