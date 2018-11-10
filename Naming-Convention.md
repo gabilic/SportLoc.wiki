@@ -15,6 +15,7 @@ Here are rules on how and in what form to write names of variables, methods, ele
 * Image view - **iv** : _iv_logo_
 * Check box - **cb** : _cb_end_time_
 * Spinner - **spn** : _spn_gender_
+* Switch - **sw** : _sw_show_password_
 * Floating Action Button - **fab**
 
 ## Layout
