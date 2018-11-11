@@ -3,6 +3,7 @@ Here are placed ideas for improvement of the application. Some of them will be i
 ## Imminent Improvement
 
 * Naming - to be put in order with naming convention
+* Fragments - everything should be put into fragments and not activities (example _ForgottenPassword_)
 
 ## General improvements
 
