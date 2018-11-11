@@ -1,5 +1,9 @@
 Here are placed ideas for improvement of the application. Some of them will be implemented and others are just on the drawing board to be discussed.
 
+## Imminent Improvement
+
+* Naming - to be put in order with naming convention
+
 ## General improvements
 
 * **Remove comments** - ability to remove your comments on someone's profile. If you want to rephrase the comment in a different way or your opinion of the person has changed, you should be able to delete your comment and add in another one.
