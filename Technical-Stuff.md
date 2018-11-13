@@ -3,7 +3,7 @@
 
 ## ERA model
 ![](https://i.imgur.com/ha5DwNc.png)
-**Note:** Columns username and email in table User is unique.
+**Note:** Columns _username_ and _email_ in table User is unique.
 
 ## Wireframe
 ![](https://i.imgur.com/JEkYx8A.png)
