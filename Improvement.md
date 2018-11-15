@@ -5,6 +5,7 @@ Here are placed ideas for improvement of the application. Some of them will be i
 * Naming - to be put in order with naming convention
 * Fragments - everything should be put into fragments and not activities (example _ForgottenPassword_)
 * Constraints - every text view that should be moving downward should be constrained by margins and width set to zero
+* Postman - scripts for backend testing should be put into technical documentation 
 
 ## General improvements
 
