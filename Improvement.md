@@ -6,6 +6,7 @@ Here are placed ideas for improvement of the application. Some of them will be i
 * Fragments - everything should be put into fragments and not activities (example _ForgottenPassword_)
 * Constraints - every text view that should be moving downward should be constrained by margins and width set to zero
 * Postman - scripts for backend testing should be put into technical documentation 
+* User requirements - should be extracted from project and written into technical documentation
 
 ## General improvements
 
