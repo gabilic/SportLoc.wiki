@@ -12,7 +12,7 @@ This page designates assignments and elements that will be done during the proje
 | Filter & Search | Meho (3) / Ilić (3) | Veki (3) |
 | Drawer | Ilić (3) | - |
 | Event application | Veki (3) | Veki (3) |
-| Profile | Ivan (1) | Fićo (2) / Ivan (2) |
+| Profile | Ivan (1) | Ivan (2) |
 | Comments | Ivan (3) / Fićo (3) | Veki (3) |
 
 **Other** - About (Veki)
