@@ -15,7 +15,6 @@ Here are placed ideas for improvement of the application. Some of them will be i
 * **Check for my events** - filter that allows you to filter out events that are made by current viewing user
 * **Show your comment first** - your comment on a person will be on top if you commented. In that way you can easily see what you've written or delete it if necessary.
 * **Autocomplete on sport search** - feature that enables autocompletion of sport words in order to make it easier to filter through sports.
-* **About** - screen with info about the developers, current version, contact mail for adding new sports or cities and other similar things present in drawer. One level adds one karma point to the user.
 
 ## Pending improvements
 
