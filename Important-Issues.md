@@ -10,4 +10,3 @@ List of things we should take into account during project development. Important
 * **Margins** should be 16dp in UI design for left and right side
 * **City** in database is actually a place, it can be city, town, village, or anything like that
 * **Sports** should have one row _Other_ for other activities that users can describe in event summary
-* **Server** could be sleeping, be patient in response from it
